@@ -24,3 +24,6 @@ Die Finanzanwendung hat zum Ziel, Benutzern umfassende Tools zur effizienten Ver
 2. **Datenbankdesign:** Entwerfen eines effizienten Datenbankschemas zum Speichern von Benutzerprofilen, Finanztransaktionen, Budgetdetails und anderen relevanten Daten.
 3. **API-Integration:** Integration der API von OpenAI in die Anwendung und etablieren Sie eine sichere Kommunikation, um KI-gesteuerte Erkenntnisse und Empfehlungen zu nutzen.
 4. **Testen:** Implementierung von strengen Testmethoden, einschließlich Unit-Tests und Integrationstests, um die Funktionalität, Sicherheit und Leistung der Anwendung sicherzustellen.
+
+
+<img width="600" alt="Technologie Schema" src="https://github.com/bxitscoders/E3FI1AT_23-24_-Finance/assets/98315033/3c4cd6df-3159-49b8-8b7a-499dcdd4e8a5">
