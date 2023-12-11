@@ -3,7 +3,7 @@
 ***
 
 ## Projektübersicht
-Die Finanzanwendung hat zum Ziel, Benutzern umfassende Tools zur effizienten Verwaltung ihrer Finanzen bereitzustellen. Sie wird mit einer benutzerfreundlichen Oberfläche entwickelt, die die WPF-Architektur verwendet, um ein nahtloses Benutzererlebnis zu gewährleisten. Die Anwendung unterstützt Standard-CRUD-Operationen, die es Benutzern ermöglichen, Finanzunterlagen zu erstellen, zu lesen, zu aktualisieren und zu löschen.
+Die Finanzanwendung hat zum Ziel, Benutzern umfassende Tools zur effizienten Verwaltung ihrer Finanzen bereitzustellen. Sie wird mit einer benutzerfreundlichen Oberfläche entwickelt, die die .NET-Architektur verwendet, um ein nahtloses Benutzererlebnis zu gewährleisten. Die Anwendung unterstützt Standard-CRUD-Operationen, die es Benutzern ermöglichen, Finanzunterlagen zu erstellen, zu lesen, zu aktualisieren und zu löschen.
 
 ***
 
@@ -20,7 +20,7 @@ Die Finanzanwendung hat zum Ziel, Benutzern umfassende Tools zur effizienten Ver
 ***
 
 ## **Entwicklungsansatz:**
-1. **WPF-Architektur:** Benutzung des WPF-Frameworks, um eine modulare und wartbare Codebasis zu erstellen, die Benutzeroberfläche, Geschäftslogik und Datenschichten trennt.
+1. **.NET-Architektur:** Benutzung des ASP.NET-Frameworks, um eine modulare und wartbare Codebasis zu erstellen, die Benutzeroberfläche, Geschäftslogik und Datenschichten trennt.
 2. **Datenbankdesign:** Entwerfen eines effizienten Datenbankschemas zum Speichern von Benutzerprofilen, Finanztransaktionen, Budgetdetails und anderen relevanten Daten.
 3. **API-Integration:** Integration der API von OpenAI in die Anwendung und etablieren Sie eine sichere Kommunikation, um KI-gesteuerte Erkenntnisse und Empfehlungen zu nutzen.
 4. **Testen:** Implementierung von strengen Testmethoden, einschließlich Unit-Tests und Integrationstests, um die Funktionalität, Sicherheit und Leistung der Anwendung sicherzustellen.
